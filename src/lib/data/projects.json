@@ -5,6 +5,11 @@
 		"period": "2024",
 		"context": "",
 		"company": "Brownbrick",
+		"order": 1,
+		"categories": [
+			"SaaS",
+			"Dashboard"
+		],
 		"description": "A robust inventory management and point-of-sale system designed for small to medium-sized businesses, featuring real-time stock tracking, sales analytics and customized features to streamline operations.",
 		"tags": [
 			"Svelte 5",
@@ -25,6 +30,11 @@
 		"period": "2023",
 		"context": "",
 		"company": "Personal",
+		"order": 2,
+		"categories": [
+			"Game",
+			"Realtime"
+		],
 		"description": "A browser take on the classic board game with AI opponents, pass-and-play, and real-time online lobbies, kept in sync through Socket.IO events and saved game snapshots.",
 		"tags": [
 			"JavaScript",
@@ -47,6 +57,11 @@
 		"period": "2026",
 		"context": "",
 		"company": "Nanokingfisher",
+		"order": 3,
+		"categories": [
+			"Website",
+			"Dashboard"
+		],
 		"description": "A news aggregator that pulls RSS feeds into country-aware categories, ranks stories by priority and reader endorsements, and comes with a full admin panel for feeds, intervals, and ad slots.",
 		"tags": [
 			"Next.js",
@@ -65,6 +80,11 @@
 		"period": "2025",
 		"context": "",
 		"company": "Nanokingfisher",
+		"order": 4,
+		"categories": [
+			"E-commerce",
+			"Dashboard"
+		],
 		"description": "An online US company-formation service: data-driven pricing by state and package, a transactional checkout that creates the account on the way, a formation status flow, and an admin panel built from scratch.",
 		"tags": [
 			"Next.js",
@@ -83,6 +103,11 @@
 		"period": "2025",
 		"context": "",
 		"company": "Brownbrick",
+		"order": 5,
+		"categories": [
+			"SaaS",
+			"Dashboard"
+		],
 		"description": "Subscription bookkeeping for consignment distributors: purchase orders, sales, returns, a ledger with full audit history, public stock menus, QR scanning, and Stripe-billed plans.",
 		"tags": [
 			"SvelteKit",
@@ -103,6 +128,12 @@
 		"period": "2024",
 		"context": "",
 		"company": "Brownbrick",
+		"order": 6,
+		"categories": [
+			"Marketplace",
+			"Education",
+			"Realtime"
+		],
 		"description": "A private-tutoring marketplace with tutor applications, trial lessons, Stripe-paid packages, a live 100ms classroom, a notice-based reschedule and refund policy, and tutor payouts.",
 		"tags": [
 			"SvelteKit",
@@ -121,6 +152,11 @@
 		"period": "2024",
 		"context": "",
 		"company": "Brownbrick",
+		"order": 7,
+		"categories": [
+			"Education",
+			"AI"
+		],
 		"description": "A workplace training app for German companies, with Whisper-generated English and German subtitles, translated quizzes, a fully localised Flutter client, and WebSocket team chat.",
 		"tags": [
 			"Flutter",
@@ -139,6 +175,11 @@
 		"period": "2024",
 		"context": "",
 		"company": "Brownbrick",
+		"order": 8,
+		"categories": [
+			"Education",
+			"UI kit"
+		],
 		"description": "A school learning management system where I built the component library the whole interface is made from, then wired it to a FastAPI backend with server-side auth and role-based routes.",
 		"tags": [
 			"SvelteKit",
@@ -156,6 +197,10 @@
 		"period": "2024",
 		"context": "",
 		"company": "Brownbrick",
+		"order": 9,
+		"categories": [
+			"Dashboard"
+		],
 		"description": "A restaurant reservation dashboard. I built the bookings timeline, which lays each table out against fifteen-minute slots on a CSS grid, plus the shared navigation and form components.",
 		"tags": [
 			"SvelteKit",
@@ -172,6 +217,11 @@
 		"period": "2024",
 		"context": "",
 		"company": "Brownbrick",
+		"order": 10,
+		"categories": [
+			"Marketplace",
+			"Education"
+		],
 		"description": "A marketplace where verified university students share their winning personal statements with applicants, with admin approval of offer letters and Stripe Connect split payouts.",
 		"tags": [
 			"SvelteKit",
@@ -189,6 +239,11 @@
 		"period": "2024",
 		"context": "",
 		"company": "Brownbrick",
+		"order": 11,
+		"categories": [
+			"Website",
+			"Education"
+		],
 		"description": "A bold marketing site for a small online tutoring business, built in a few weeks on my own Svelte component kit, with the start of a dashboard for tutors and students.",
 		"tags": [
 			"SvelteKit",
@@ -205,6 +260,10 @@
 		"period": "2026",
 		"context": "",
 		"company": "Personal",
+		"order": 12,
+		"categories": [
+			"Website"
+		],
 		"description": "A bilingual events platform for community and charity programmes: categorised event listings, per-event registration forms built from a JSON schema, optional fixed or open fees in BDT, Google sign-in, and an admin area for events and registrations.",
 		"tags": [
 			"Next.js",
@@ -225,6 +284,12 @@
 		"period": "2024",
 		"context": "",
 		"company": "Personal",
+		"order": 13,
+		"categories": [
+			"AI",
+			"Realtime",
+			"Maps"
+		],
 		"description": "A campus transport system where a gate camera reads bus number plates with YOLOv8 and EasyOCR to mark buses in or out, drivers stream their location live over WebSockets, and commuters follow routes and reserve seats.",
 		"tags": [
 			"SvelteKit",
@@ -246,6 +311,11 @@
 		"period": "2025",
 		"context": "",
 		"company": "Polygon Systems",
+		"order": 14,
+		"categories": [
+			"SaaS",
+			"Realtime"
+		],
 		"description": "A team workspace for organisations: invite-based teams, a realtime kanban board, end-to-end encrypted group messaging, posts written in a block editor, invoices, shared files, and a separate admin console.",
 		"tags": [
 			"SvelteKit",
@@ -265,6 +335,11 @@
 		"period": "2025",
 		"context": "",
 		"company": "Polygon Systems",
+		"order": 15,
+		"categories": [
+			"Dashboard",
+			"Realtime"
+		],
 		"description": "A device-management backend and dashboard for an organisation's sensors: per-device access tokens, temperature and file ingestion buffered through a Redis queue and written in batches, and a dashboard for devices, keys, files, and users.",
 		"tags": [
 			"SvelteKit",
@@ -284,6 +359,10 @@
 		"period": "2025",
 		"context": "",
 		"company": "Nanokingfisher",
+		"order": 16,
+		"categories": [
+			"Healthcare"
+		],
 		"description": "A diagnostic-centre management system covering patient diagnoses, lab reporting, report delivery, dues, expenses, and doctor commissions, with TCP listeners that take results straight from lab analysers over HL7 and ASTM.",
 		"tags": [
 			"PHP",
@@ -302,6 +381,10 @@
 		"period": "2026",
 		"context": "",
 		"company": "Personal",
+		"order": 17,
+		"categories": [
+			"Dashboard"
+		],
 		"description": "A small preorder admin built around Server Actions: a list with server-side filtering, sorting, and pagination, inline status toggles, and a shared create and edit form with validation and toast feedback.",
 		"tags": [
 			"Next.js",
@@ -323,6 +406,11 @@
 		"period": "2024",
 		"context": "",
 		"company": "Brownbrick",
+		"order": 18,
+		"categories": [
+			"Marketplace",
+			"Maps"
+		],
 		"description": "A property marketplace for renting and selling, with separate provider and seeker accounts, listings that go through admin approval, map-based property locations, and paid subscriptions with payment history.",
 		"tags": [
 			"SvelteKit",
@@ -341,6 +429,10 @@
 		"period": "2023",
 		"context": "",
 		"company": "Personal",
+		"order": 19,
+		"categories": [
+			"Website"
+		],
 		"description": "A chassis-number lookup service for Japanese auction cars: buyers search a chassis number to see its auction sheet, and staff manage cars, documents, QR codes, and approval status from a dashboard.",
 		"tags": [
 			"SvelteKit",
@@ -358,6 +450,10 @@
 		"period": "2024",
 		"context": "",
 		"company": "Brownbrick",
+		"order": 20,
+		"categories": [
+			"UI kit"
+		],
 		"description": "A Svelte and Tailwind implementation of a full design kit: around thirty-five dashboard, settings, landing, and informational pages built from one set of shared components and Chart.js charts.",
 		"tags": [
 			"SvelteKit",
@@ -374,6 +470,10 @@
 		"period": "2023",
 		"context": "",
 		"company": "Personal",
+		"order": 21,
+		"categories": [
+			"Visualizer"
+		],
 		"description": "A step-through visualiser for eight sorting algorithms, from bubble sort to heap sort. Enter your own numbers, then step forwards and backwards or let it auto-play while each comparison and swap is highlighted.",
 		"tags": [
 			"JavaScript",
@@ -391,6 +491,10 @@
 		"period": "2022",
 		"context": "",
 		"company": "Personal",
+		"order": 22,
+		"categories": [
+			"Visualizer"
+		],
 		"description": "A grid sandbox for comparing pathfinding algorithms (BFS, DFS, Dijkstra, Bellman-Ford, A*, and Yen's K shortest paths) with 4- or 8-directional movement, editable blockades, and animated traversal.",
 		"tags": [
 			"JavaScript",
@@ -408,6 +512,10 @@
 		"period": "2023",
 		"context": "",
 		"company": "Personal",
+		"order": 23,
+		"categories": [
+			"Maps"
+		],
 		"description": "A map-first discovery app that lists events, food, offers, and services near you next to an OpenLayers map, with switchable base layers, a liked state, and animated list transitions.",
 		"tags": [
 			"SvelteKit",
@@ -426,6 +534,10 @@
 		"period": "2022",
 		"context": "",
 		"company": "Personal",
+		"order": 24,
+		"categories": [
+			"Education"
+		],
 		"description": "A timed quiz app where anyone can build a quiz with a time limit and take it later. The countdown runs in a Web Worker so it stays accurate when the tab is in the background.",
 		"tags": [
 			"JavaScript",
@@ -444,6 +556,10 @@
 		"period": "2022",
 		"context": "",
 		"company": "Personal",
+		"order": 25,
+		"categories": [
+			"Website"
+		],
 		"description": "A collection of early front-end work: landing pages and storefront templates, ad banners, a command-palette search UI, a Three.js and cannon-es physics sandbox, and an in-browser face-detection check.",
 		"tags": [
 			"JavaScript",
@@ -462,6 +578,10 @@
 		"period": "2023",
 		"context": "",
 		"company": "Personal",
+		"order": 26,
+		"categories": [
+			"Healthcare"
+		],
 		"description": "A desktop hospital and diagnostic-centre management system: patient registration across lab, indoor, and hospital care, lab test billing with discounts and dues, per-test report templates rendered to PDF, admissions, daily transactions, and test statistics.",
 		"tags": [
 			"Flutter",
@@ -480,6 +600,11 @@
 		"period": "2025",
 		"context": "",
 		"company": "Personal",
+		"order": 27,
+		"categories": [
+			"UI kit",
+			"Dashboard"
+		],
 		"description": "A SvelteKit component kit and dashboard starter, with inputs, uploads, tabs, steppers, a calendar, and nested layouts, plus a real-time chat module backed by a FastAPI service with JWT auth and WebSocket chatrooms.",
 		"tags": [
 			"SvelteKit",

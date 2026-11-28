@@ -1,6 +1,6 @@
 import { error } from '@sveltejs/kit';
 import { companies, companiesById } from '$lib/data/companies';
-import projects from '$lib/data/projects.json';
+import { projects } from '$lib/data/projects';
 
 export const prerender = true;
 
