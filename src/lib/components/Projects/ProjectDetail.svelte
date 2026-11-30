@@ -128,20 +128,3 @@
 		<p class="text-xl">Select a project to view details</p>
 	</div>
 {/if}
-
-<style>
-	/* Custom scrollbar for the thumbnail list */
-	.overflow-y-auto::-webkit-scrollbar {
-		width: 4px;
-	}
-	.overflow-y-auto::-webkit-scrollbar-track {
-		background: transparent;
-	}
-	.overflow-y-auto::-webkit-scrollbar-thumb {
-		background: #cbd5e1;
-		border-radius: 4px;
-	}
-	.dark .overflow-y-auto::-webkit-scrollbar-thumb {
-		background: #475569;
-	}
-</style>

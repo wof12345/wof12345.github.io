@@ -1,7 +1,9 @@
 // How long the indicator stays visible after the last scroll event.
 const VISIBLE_MS = 900;
-// Indicator thickness, inset from the edge, and minimum length, in px.
-const SIZE = 3;
+// Indicator thickness, gap kept from the area's content, inset from the
+// viewport edge, and minimum length, in px.
+const SIZE = 4;
+const GAP = 10;
 const INSET = 4;
 const MIN_LENGTH = 28;
 
@@ -39,14 +41,16 @@ export function quietScrollbars() {
 		const length = Math.max(MIN_LENGTH, track * ratio);
 		const offset = ((vertical ? el.scrollTop : el.scrollLeft) / scrollMax) * (track - length);
 
+		// Sit just outside the area so the thumb doesn't crowd its content,
+		// falling back to inside when the area runs up to the viewport edge.
 		const s = thumb.style;
 		if (vertical) {
 			s.top = `${rect.top + INSET + offset}px`;
-			s.left = `${rect.right - INSET - SIZE}px`;
+			s.left = `${Math.min(rect.right + GAP, window.innerWidth - INSET - SIZE)}px`;
 			s.width = `${SIZE}px`;
 			s.height = `${length}px`;
 		} else {
-			s.top = `${rect.bottom - INSET - SIZE}px`;
+			s.top = `${Math.min(rect.bottom + GAP, window.innerHeight - INSET - SIZE)}px`;
 			s.left = `${rect.left + INSET + offset}px`;
 			s.width = `${length}px`;
 			s.height = `${SIZE}px`;
