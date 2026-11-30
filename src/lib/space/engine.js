@@ -631,19 +631,18 @@ export function createSpace(canvas, { tier = 'high', onDragChange, onSlow } = {}
 	// --- Camera ---------------------------------------------------------------
 
 	/**
-	 * A camera placement. `reach` scales the pointer parallax with how far
-	 * the camera stands from its subject.
-	 * @typedef {{ pos: THREE.Vector3, quat: THREE.Quaternion, reach: number }} Shot
+	 * A camera placement.
+	 * @typedef {{ pos: THREE.Vector3, quat: THREE.Quaternion }} Shot
 	 */
 
 	const AXIS_X = new THREE.Vector3(1, 0, 0);
 	const AXIS_Y = new THREE.Vector3(0, 1, 0);
 	const lookM = new THREE.Matrix4();
 
-	/** @param {THREE.Vector3} eye @param {THREE.Vector3} target @param {number} reach @returns {Shot} */
-	function shot(eye, target, reach) {
+	/** @param {THREE.Vector3} eye @param {THREE.Vector3} target @returns {Shot} */
+	function shot(eye, target) {
 		lookM.lookAt(eye, target, AXIS_Y);
-		return { pos: eye, quat: new THREE.Quaternion().setFromRotationMatrix(lookM), reach };
+		return { pos: eye, quat: new THREE.Quaternion().setFromRotationMatrix(lookM) };
 	}
 
 	/**
@@ -656,7 +655,7 @@ export function createSpace(canvas, { tier = 'high', onDragChange, onSlow } = {}
 		return Math.max(introPose.camera.z, (EARTH_RADIUS * 1.65) / halfWidth);
 	}
 
-	const introShot = () => shot(new THREE.Vector3(0, 0, introDistance()), new THREE.Vector3(), 1);
+	const introShot = () => shot(new THREE.Vector3(0, 0, introDistance()), new THREE.Vector3());
 
 	/** A home station: frames the earth where the station puts it on screen. */
 	function stationShot() {
@@ -670,8 +669,7 @@ export function createSpace(canvas, { tier = 'high', onDragChange, onSlow } = {}
 		const k = 1 / s.planets.scale;
 		return shot(
 			new THREE.Vector3((s.camera.x - gx) * k, (s.camera.y - gy) * k, cz * k),
-			new THREE.Vector3(-gx * k, (s.camera.y - gy) * k, 0),
-			k
+			new THREE.Vector3(-gx * k, (s.camera.y - gy) * k, 0)
 		);
 	}
 
@@ -694,7 +692,7 @@ export function createSpace(canvas, { tier = 'high', onDragChange, onSlow } = {}
 			.clone()
 			.addScaledVector(right, -framing.x * dist)
 			.addScaledVector(up, -framing.y * dist);
-		return shot(eye, target, r / 2);
+		return shot(eye, target);
 	}
 
 	/** Where the camera should be right now. */
@@ -704,8 +702,8 @@ export function createSpace(canvas, { tier = 'high', onDragChange, onSlow } = {}
 		return stationShot();
 	}
 
-	/** The camera's resting placement (before pointer parallax). @type {Shot} */
-	const view = { pos: new THREE.Vector3(), quat: new THREE.Quaternion(), reach: 1 };
+	/** The camera's current placement. @type {Shot} */
+	const view = { pos: new THREE.Vector3(), quat: new THREE.Quaternion() };
 	/** @type {{ from: Shot, to: Shot, t: number, duration: number, arc: number } | null} */
 	let flight = null;
 
@@ -717,7 +715,7 @@ export function createSpace(canvas, { tier = 'high', onDragChange, onSlow } = {}
 			return;
 		}
 		flight = {
-			from: { pos: view.pos.clone(), quat: view.quat.clone(), reach: view.reach },
+			from: { pos: view.pos.clone(), quat: view.quat.clone() },
 			to,
 			t: 0,
 			// Longer trips take longer, but only logarithmically: Neptune isn't a 30x wait.
@@ -731,7 +729,6 @@ export function createSpace(canvas, { tier = 'high', onDragChange, onSlow } = {}
 		flight = null;
 		view.pos.copy(to.pos);
 		view.quat.copy(to.quat);
-		view.reach = to.reach;
 	}
 
 	/** @param {number} dt */
@@ -743,14 +740,12 @@ export function createSpace(canvas, { tier = 'high', onDragChange, onSlow } = {}
 		view.pos.lerpVectors(from.pos, to.pos, s);
 		view.pos.y += flight.arc * Math.sin(Math.PI * s);
 		view.quat.slerpQuaternions(from.quat, to.quat, s);
-		view.reach = THREE.MathUtils.lerp(from.reach, to.reach, s);
 		if (flight.t === 1) flight = null;
 	}
 
 	// Animated state. Opacity fades in over ~0.7 s.
 	const earthOpacity = new Damped(0, 3.5);
 	const moonOpacity = new Damped(0, 3.5);
-	const pointer = { x: new Damped(0, 3), y: new Damped(0, 3) };
 
 	let started = false;
 	let stationIndex = 0;
@@ -868,8 +863,6 @@ export function createSpace(canvas, { tier = 'high', onDragChange, onSlow } = {}
 			drag.t = now;
 			return;
 		}
-		pointer.x.target = (e.clientX / window.innerWidth - 0.5) * 2;
-		pointer.y.target = (e.clientY / window.innerHeight - 0.5) * 2;
 		if (e.target === canvas) canvas.style.cursor = pick(e) ? 'grab' : '';
 	}
 
@@ -927,8 +920,6 @@ export function createSpace(canvas, { tier = 'high', onDragChange, onSlow } = {}
 	window.addEventListener('pointerup', onPointerUp);
 	window.addEventListener('pointercancel', onPointerUp);
 
-	const camRight = new THREE.Vector3();
-	const camUp = new THREE.Vector3();
 	const clock = new THREE.Clock();
 	renderer.setAnimationLoop((time) => {
 		watchFrameRate(time);
@@ -959,15 +950,8 @@ export function createSpace(canvas, { tier = 'high', onDragChange, onSlow } = {}
 		/** @type {THREE.MeshStandardMaterial} */ (moon.material).opacity = mo;
 
 		stepFlight(dt);
-		const px = pointer.x.step(dt);
-		const py = pointer.y.step(dt);
 		camera.quaternion.copy(view.quat);
-		camRight.copy(AXIS_X).applyQuaternion(view.quat);
-		camUp.copy(AXIS_Y).applyQuaternion(view.quat);
-		camera.position
-			.copy(view.pos)
-			.addScaledVector(camRight, px * 0.4 * view.reach)
-			.addScaledVector(camUp, -py * 0.25 * view.reach);
+		camera.position.copy(view.pos);
 
 		// From afar the earth is a dot: skip its see-through layers.
 		clouds.visible = atmosphere.visible =
