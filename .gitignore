@@ -28,3 +28,5 @@ src/lib/paraglide
 
 # IED
 *.code-workspace
+# Private work-history notes (kept locally, not published)
+src/lib/data/innovationwithin-cv.json

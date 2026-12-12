@@ -557,13 +557,12 @@
 							</div>
 							<ul class="points">
 								<li>
-									Built the <b>AI transcript auto-correction pipeline end to end</b> — detection in an
-									event-driven Lambda, apply/reject/undo APIs, audio-timestamp redistribution, and an
-									opt-in automatic correction flow.
+									<b>Built an AI-driven processing pipeline end to end</b>, from event-driven AWS
+									Lambda processing to the APIs and automated flows that serve it.
 								</li>
 								<li>
-									<b>Cut ~530 ms from every correction click</b> by profiling each layer; auth
-									middleware dropped from ~210 ms to ~50 ms (<b>−75%</b>) and server time per accept
+									<b>Cut ~530 ms from a core user interaction</b> by profiling each layer; auth
+									middleware dropped from ~210 ms to ~50 ms (<b>−75%</b>) and server time per request
 									nearly halved.
 								</li>
 								<li>
@@ -571,12 +570,12 @@
 									including the move to AWS SDK v3 and Express 5.
 								</li>
 								<li>
-									Decomposed a legacy Express monolith into domain modules and migrated meeting state
+									Decomposed a legacy Express monolith into domain modules and migrated core data
 									from DynamoDB to relational tables <b>without breaking frontend contracts</b>.
 								</li>
 								<li>
-									Hardened the AI insight-generation ECS worker with retry/backoff, idempotent
-									conditional writes, and recovery for crashed tasks.
+									Hardened background ECS workers with retry/backoff, idempotent conditional writes,
+									and recovery for crashed tasks.
 								</li>
 							</ul>
 						</div>

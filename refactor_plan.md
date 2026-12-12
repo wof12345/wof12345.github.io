@@ -121,17 +121,18 @@ URLs, prerendered, SEO intact), but they render **over the same 3D scene**:
 
 ## 4. Content: "Builder"
 
-Taken from the InnovationWithin work history (`innovationwithin-cv.json`):
+Taken from the InnovationWithin backend role, described without product
+feature names:
 
-- **Agents & AI pipelines:** event-driven AI correction detection in Lambda, an
-  opt-in auto-correction and analysis flow, a hardened AI insight-generation ECS
-  worker, a versioned prompt library, OpenAI / Portkey.
+- **Agents & AI pipelines:** event-driven AI processing in Lambda, opt-in
+  automated flows, hardened background ECS workers, a versioned prompt library,
+  OpenAI / Portkey.
 - **System design:** monolith split into domain modules, a standalone webhook
   service (SQS vs HTTP handoff), DynamoDB → relational migration, idempotent and
   retry-safe workers.
-- **Performance & platform:** ~530 ms cut per correction click through per-layer
-  profiling, the Node 18 → 24 rollout across Lambda and ECS, and CloudWatch
-  instrumentation.
+- **Performance & platform:** ~530 ms cut from a core interaction through
+  per-layer profiling, the Node 18 → 24 rollout across Lambda and ECS, and
+  CloudWatch instrumentation.
 
 ## 5. Phases
 
