@@ -255,30 +255,6 @@
 		"links": {}
 	},
 	{
-		"id": "islamic-events",
-		"name": "Islamic Events",
-		"period": "2026",
-		"context": "",
-		"company": "Personal",
-		"order": 12,
-		"categories": [
-			"Website"
-		],
-		"description": "A bilingual events platform for community and charity programmes: categorised event listings, per-event registration forms built from a JSON schema, optional fixed or open fees in BDT, Google sign-in, and an admin area for events and registrations.",
-		"tags": [
-			"Next.js",
-			"React",
-			"TypeScript",
-			"Prisma",
-			"PostgreSQL",
-			"NextAuth",
-			"next-intl",
-			"Tailwind CSS"
-		],
-		"image": "/islamic-events/p_1.png",
-		"links": {}
-	},
-	{
 		"id": "campus-bus-tracker",
 		"name": "Campus Bus Tracker",
 		"period": "2024",
@@ -304,124 +280,6 @@
 		"links": {
 			"github": "https://github.com/wof12345/lisence-detection-svelte"
 		}
-	},
-	{
-		"id": "psplatform",
-		"name": "PSPlatform",
-		"period": "2025",
-		"context": "",
-		"company": "Polygon Systems",
-		"order": 14,
-		"categories": [
-			"SaaS",
-			"Realtime"
-		],
-		"description": "A team workspace for organisations: invite-based teams, a realtime kanban board, end-to-end encrypted group messaging, posts written in a block editor, invoices, shared files, and a separate admin console.",
-		"tags": [
-			"SvelteKit",
-			"Supabase",
-			"PostgreSQL",
-			"TweetNaCl",
-			"Editor.js",
-			"Tailwind CSS",
-			"Cloudflare"
-		],
-		"image": "/psplatform/p_1.png",
-		"links": {}
-	},
-	{
-		"id": "iot-manager",
-		"name": "IoT Manager",
-		"period": "2025",
-		"context": "",
-		"company": "Polygon Systems",
-		"order": 15,
-		"categories": [
-			"Dashboard",
-			"Realtime"
-		],
-		"description": "A device-management backend and dashboard for an organisation's sensors: per-device access tokens, temperature and file ingestion buffered through a Redis queue and written in batches, and a dashboard for devices, keys, files, and users.",
-		"tags": [
-			"SvelteKit",
-			"Drizzle ORM",
-			"SQLite",
-			"BullMQ",
-			"Redis",
-			"Docker",
-			"Tailwind CSS"
-		],
-		"image": "/iot-manager/p_1.png",
-		"links": {}
-	},
-	{
-		"id": "serum-diagnostics",
-		"name": "Serum Diagnostics",
-		"period": "2025",
-		"context": "",
-		"company": "Nanokingfisher",
-		"order": 16,
-		"categories": [
-			"Healthcare"
-		],
-		"description": "A diagnostic-centre management system covering patient diagnoses, lab reporting, report delivery, dues, expenses, and doctor commissions, with TCP listeners that take results straight from lab analysers over HL7 and ASTM.",
-		"tags": [
-			"PHP",
-			"CodeIgniter",
-			"MySQL",
-			"HL7",
-			"ASTM E1394",
-			"mPDF"
-		],
-		"image": "/serum-diagnostics/p_1.png",
-		"links": {}
-	},
-	{
-		"id": "preorder-manager",
-		"name": "Preorder Manager",
-		"period": "2026",
-		"context": "",
-		"company": "Personal",
-		"order": 17,
-		"categories": [
-			"Dashboard"
-		],
-		"description": "A small preorder admin built around Server Actions: a list with server-side filtering, sorting, and pagination, inline status toggles, and a shared create and edit form with validation and toast feedback.",
-		"tags": [
-			"Next.js",
-			"React",
-			"TypeScript",
-			"Prisma",
-			"libSQL",
-			"Zod",
-			"Tailwind CSS"
-		],
-		"image": "/preorder-manager/p_1.png",
-		"links": {
-			"github": "https://github.com/wof12345/xubiter-project"
-		}
-	},
-	{
-		"id": "ra-marketplace",
-		"name": "RA Marketplace",
-		"period": "2024",
-		"context": "",
-		"company": "Brownbrick",
-		"order": 18,
-		"categories": [
-			"Marketplace",
-			"Maps"
-		],
-		"description": "A property marketplace for renting and selling, with separate provider and seeker accounts, listings that go through admin approval, map-based property locations, and paid subscriptions with payment history.",
-		"tags": [
-			"SvelteKit",
-			"FastAPI",
-			"SQLAlchemy",
-			"PostgreSQL",
-			"OpenLayers",
-			"Tailwind CSS"
-		],
-		"image": "/ra-marketplace/p_1.png",
-		"links": {}
 	},
 	{
 		"id": "car-auction",
@@ -472,7 +330,8 @@
 		"company": "Personal",
 		"order": 21,
 		"categories": [
-			"Visualizer"
+			"Visualizer",
+			"Amateur"
 		],
 		"description": "A step-through visualiser for eight sorting algorithms, from bubble sort to heap sort. Enter your own numbers, then step forwards and backwards or let it auto-play while each comparison and swap is highlighted.",
 		"tags": [
@@ -493,7 +352,8 @@
 		"company": "Personal",
 		"order": 22,
 		"categories": [
-			"Visualizer"
+			"Visualizer",
+			"Amateur"
 		],
 		"description": "A grid sandbox for comparing pathfinding algorithms (BFS, DFS, Dijkstra, Bellman-Ford, A*, and Yen's K shortest paths) with 4- or 8-directional movement, editable blockades, and animated traversal.",
 		"tags": [
@@ -507,28 +367,6 @@
 		}
 	},
 	{
-		"id": "map-tour",
-		"name": "Waive",
-		"period": "2023",
-		"context": "",
-		"company": "Personal",
-		"order": 23,
-		"categories": [
-			"Maps"
-		],
-		"description": "A map-first discovery app that lists events, food, offers, and services near you next to an OpenLayers map, with switchable base layers, a liked state, and animated list transitions.",
-		"tags": [
-			"SvelteKit",
-			"OpenLayers",
-			"Turf.js",
-			"Tailwind CSS"
-		],
-		"image": "/map-tour/p_1.png",
-		"links": {
-			"github": "https://github.com/wof12345/projectMapTour"
-		}
-	},
-	{
 		"id": "quiz-app",
 		"name": "Quiz App",
 		"period": "2022",
@@ -536,7 +374,8 @@
 		"company": "Personal",
 		"order": 24,
 		"categories": [
-			"Education"
+			"Education",
+			"Amateur"
 		],
 		"description": "A timed quiz app where anyone can build a quiz with a time limit and take it later. The countdown runs in a Web Worker so it stays accurate when the tab is in the background.",
 		"tags": [
@@ -549,28 +388,6 @@
 		"links": {
 			"github": "https://github.com/wof12345/common-quiz-app"
 		}
-	},
-	{
-		"id": "frontend-playground",
-		"name": "Front-end Playground",
-		"period": "2022",
-		"context": "",
-		"company": "Personal",
-		"order": 25,
-		"categories": [
-			"Website"
-		],
-		"description": "A collection of early front-end work: landing pages and storefront templates, ad banners, a command-palette search UI, a Three.js and cannon-es physics sandbox, and an in-browser face-detection check.",
-		"tags": [
-			"JavaScript",
-			"HTML",
-			"CSS",
-			"SvelteKit",
-			"Three.js",
-			"face-api.js"
-		],
-		"image": "/frontend-playground/p_1.png",
-		"links": {}
 	},
 	{
 		"id": "metro-hms",
